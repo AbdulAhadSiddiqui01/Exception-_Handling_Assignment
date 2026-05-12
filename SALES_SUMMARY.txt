@@ -1,0 +1,6 @@
+Region & Product | Total Sales
+--------------------------------
+South | Product E -> Rs.50
+North | Product A -> Rs.460
+North | Product C -> Rs.120
+North | Product B -> Rs.795
